@@ -7,7 +7,7 @@ require (
 	github.com/spf13/pflag v1.1.0
 	github.com/twmb/franz-go v1.22.4
 	github.com/twmb/franz-go/pkg/kadm v1.20.1
-	github.com/twmb/franz-go/pkg/kmsg v1.15.2
+	github.com/twmb/franz-go/pkg/kmsg v1.15.3
 	k8s.io/api v0.37.3
 	k8s.io/apimachinery v0.37.3
 	k8s.io/client-go v0.37.3
