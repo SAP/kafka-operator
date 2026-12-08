@@ -1,6 +1,6 @@
 module github.com/sap/kafka-operator
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/sap/go-generics v0.2.82
