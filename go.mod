@@ -3,7 +3,7 @@ module github.com/sap/kafka-operator
 go 1.27.5
 
 require (
-	github.com/sap/go-generics v0.2.84
+	github.com/sap/go-generics v0.2.86
 	github.com/spf13/pflag v1.1.0
 	github.com/twmb/franz-go v1.22.5
 	github.com/twmb/franz-go/pkg/kadm v1.20.1
